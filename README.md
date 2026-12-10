@@ -2,18 +2,20 @@
 
 I design movement games. In **DASHER**, the player reads a gap at speed. In **SHIFT**, the player can stop and work out which weight will open the way forward.
 
-**[Open DASHER in Roblox Studio](https://github.com/Lloydhf/Dasher#try-the-current-build)** &nbsp;·&nbsp; **[Download SHIFT for Windows](https://github.com/Lloydhf/unity-movement-lab/releases/tag/shift-v0.2-portable-2026-11-04)**
+**[Download DASHER · Rush 0.11.4 for Studio](https://github.com/Lloydhf/Dasher#try-the-current-build)** &nbsp;·&nbsp; **[Download SHIFT for Windows](https://github.com/Lloydhf/unity-movement-lab/releases/tag/shift-v0.2-portable-2026-11-04)**
 
-<a href="https://github.com/Lloydhf/Dasher"><img src="https://raw.githubusercontent.com/Lloydhf/Dasher/6e76940cf8486d0f877eab8eb3a4beed8d68a58f/assets/screenshots/crystal-run.png" width="320" alt="DASHER 0.11.2 gameplay. The racer faces a line of stepping stones inside Crystal Run."></a>
+<a href="https://github.com/Lloydhf/Dasher"><img src="https://raw.githubusercontent.com/Lloydhf/Dasher/33f522fc26f19d79605506f599a69f28a73b9f39/docs/circuit-0.13/spillway.jpg" height="180" alt="DASHER Circuit 0.13. Stairs lead to a high catwalk beside a lower pipe route in Spillway."></a>
 <a href="https://github.com/Lloydhf/unity-movement-lab"><img src="https://raw.githubusercontent.com/Lloydhf/unity-movement-lab/4bad06a0cce74582e7b569c6cad1a87b8f2d08c4/docs/images/shift-v0.2-gameplay.png" width="320" alt="SHIFT gameplay. A robot in heavy mode stands at a station beneath a raised platform."></a>
 
-## DASHER · When does a race feel finished?
+## DASHER · Two ways across the water
 
-**Roblox Studio / Luau** · Studio build **Rush 0.11.4**
+**Roblox Studio / Luau** · Latest local build **Circuit 0.13** · Playable GitHub download **Rush 0.11.4**
 
-I shortened the final stretch of Crystal Run by two jumps. A player who clears all five sections can now finish by landing anywhere on the final platform or dashing across its front stripe. The result card flags a new personal best. My next playtest question is whether a first-time player can tell which movement ended the race.
+In Spillway you can race the rising water through a pipe channel or climb to the longer catwalk. I wanted route choices like this to make each course feel different. Crystal Run rewards precise landings, while Beat Foundry asks you to read a light sequence and time your jumps.
 
-[Read the design case study](https://github.com/Lloydhf/Dasher/blob/main/docs/PORTFOLIO.md) · [Download the 0.11.4 Studio package](https://raw.githubusercontent.com/Lloydhf/Dasher/4061e802cdfb7cdb64732a7cf3c8993295d0d422/Dasher-Studio.zip)
+All three eight-sector courses were completed in automated Studio runs. I like the added variety, but the performance and race feel still fall short of what I want. I’ve paused development at this version.
+
+[Read the Circuit design case study](https://github.com/Lloydhf/Dasher/blob/main/docs/PORTFOLIO.md) · [See the Studio test results](https://github.com/Lloydhf/Dasher/blob/main/docs/TESTING.md) · [Download the Rush 0.11.4 Studio package](https://raw.githubusercontent.com/Lloydhf/Dasher/4061e802cdfb7cdb64732a7cf3c8993295d0d422/Dasher-Studio.zip)
 
 ## SHIFT · One robot, two weights
 
